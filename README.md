@@ -98,6 +98,7 @@ Switching the TV on via the network requires **Networked Standby** and **Powered
     ### **WORK IN PROGRESS**
 -->
 ### **WORK IN PROGRESS**
+- (copilot) Adapter requires node.js >= 22.22.2 now
 - (bluefox) Added connectionType and dataSource to io-package.json
 - (bluefox) Corrected the role of info.tv_on
 - (bluefox) Adapter is tested with node.js 22, 24 and 26
