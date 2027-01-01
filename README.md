@@ -139,7 +139,7 @@ Switching the TV on via the network requires **Networked Standby** and **Powered
 ## License
 The MIT License (MIT)
 
-Copyright (c) 2023-2026 iobroker-community-adapters <iobroker-community-adapters@gmx.de>  
+Copyright (c) 2023-2027 iobroker-community-adapters <iobroker-community-adapters@gmx.de>  
 Copyright (c) 2018-2021 ldittmar <iobroker@lmdsoft.de>, Jens Maus <mail@jens-maus.de>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
